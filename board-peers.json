@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "peers": {
+    "abdullah a shayeb": [
+      "aljazi"
+    ],
+    "aljazi": [
+      "abdullah a shayeb"
+    ],
+    "amani": [
+      "rahaf"
+    ],
+    "manal": [
+      "wardah"
+    ],
+    "rahaf": [
+      "amani"
+    ],
+    "wardah": [
+      "manal"
+    ]
+  }
+}
